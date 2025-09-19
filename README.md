@@ -15,7 +15,7 @@ Bu projede kullanılan frameworkler ve programlama dilleri aşağıdaki gibidir.
 Projeyi klonlayın
 
 ```cmd
-  git clone https://link-to-project
+  git clone https://github.com/KubilAydin/H9-ReactiveReact.git
 ```
 
 
